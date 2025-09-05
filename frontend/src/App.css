@@ -1,0 +1,27 @@
+/* 应用样式 */
+.app-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.error-message {
+  color: #f44336;
+  margin: 1rem 0;
+  padding: 0.5rem;
+  border-radius: 4px;
+  background-color: rgba(244, 67, 54, 0.1);
+}
+
+.loading {
+  margin: 2rem 0;
+  font-size: 1.2rem;
+  color: #646cff;
+}
+
+.initial-message {
+  margin: 2rem 0;
+  font-size: 1.1rem;
+  color: #666;
+}
